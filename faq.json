@@ -1,0 +1,147 @@
+[
+  {
+    "question": "How can I reset my password?",
+    "answer": "To reset your password, click on 'Forgot Password' on the login page."
+  },
+  {
+    "question": "What is the refund policy?",
+    "answer": "Our refund policy allows returns within 30 days of purchase."
+  },
+  {
+    "question": "How do I contact support?",
+    "answer": "You can contact support at support@example.com."
+  },
+  {
+    "question": "Should I login now?",
+    "answer": "Yes, you need to login to proceed further."
+  },
+  {
+    "question": "How do I update my profile?",
+    "answer": "To update your profile, go to Settings > Profile and make your changes."
+  },
+  {
+    "question": "Can I change my email address?",
+    "answer": "Yes, navigate to your account settings and update your email address."
+  },
+  {
+    "question": "Where can I view my order history?",
+    "answer": "You can view your order history under the 'My Orders' section in your account."
+  },
+  {
+    "question": "Do you offer customer support on weekends?",
+    "answer": "Yes, our support team is available 7 days a week from 9 AM to 6 PM."
+  },
+  {
+    "question": "Is my data secure?",
+    "answer": "Yes, we use advanced encryption and follow best practices to keep your data secure."
+  },
+  {
+    "question": "How can I delete my account?",
+    "answer": "Please contact support@example.com to initiate account deletion."
+  },
+  {
+    "question": "Can I track my shipment?",
+    "answer": "Yes, tracking details will be sent to your registered email after dispatch."
+  },
+  {
+    "question": "What payment methods are accepted?",
+    "answer": "We accept credit/debit cards, net banking, UPI, and digital wallets."
+  },
+  {
+    "question": "Is there a mobile app?",
+    "answer": "Yes, our mobile app is available on both Android and iOS platforms."
+  },
+  {
+    "question": "How can I subscribe to your newsletter?",
+    "answer": "You can subscribe by entering your email at the bottom of our homepage."
+  },
+  {
+    "question": "Can I cancel my order?",
+    "answer": "Orders can be canceled within 2 hours of placement from the 'My Orders' section."
+  },
+  {
+    "question": "How do I change my password?",
+    "answer": "Go to Account Settings > Security > Change Password."
+  },
+  {
+    "question": "Why am I not receiving verification emails?",
+    "answer": "Check your spam folder. If it's still missing, add no-reply@example.com to your contacts."
+  },
+  {
+    "question": "Can I access my account on multiple devices?",
+    "answer": "Yes, you can log in from multiple devices at the same time."
+  },
+  {
+    "question": "Is there a dark mode available?",
+    "answer": "Yes, go to Settings > Display > Enable Dark Mode."
+  },
+  {
+    "question": "How do I report a bug or issue?",
+    "answer": "You can report bugs via our support form or email us at bugs@example.com."
+  },
+  {
+    "question": "What is the expected delivery time?",
+    "answer": "Delivery usually takes 3\u20135 business days, depending on your location."
+  },
+  {
+    "question": "How do I upgrade my plan?",
+    "answer": "Go to Billing > Upgrade Plan and choose your preferred option."
+  },
+  {
+    "question": "Will I lose data when switching plans?",
+    "answer": "No, your data remains intact during plan upgrades or downgrades."
+  },
+  {
+    "question": "How can I turn off notifications?",
+    "answer": "Navigate to Settings > Notifications and toggle off the ones you don't want."
+  },
+  {
+    "question": "Can I share my subscription with others?",
+    "answer": "Sharing subscriptions depends on the plan. Family and Team plans allow it."
+  },
+  {
+    "question": "Where are you based?",
+    "answer": "Our headquarters is located in Bangalore, India."
+  },
+  {
+    "question": "How do I download my invoices?",
+    "answer": "Invoices are available under Billing > Payment History."
+  },
+  {
+    "question": "What browsers are supported?",
+    "answer": "We support Chrome, Firefox, Edge, and Safari (latest versions)."
+  },
+  {
+    "question": "Can I retrieve deleted data?",
+    "answer": "Yes, deleted data can be recovered from Trash within 30 days."
+  },
+  {
+    "question": "How do I apply a promo code?",
+    "answer": "You can apply promo codes at checkout before completing your payment."
+  },
+  {
+    "question": "What happens if my payment fails?",
+    "answer": "You'll receive a notification, and we\u2019ll retry automatically after 24 hours."
+  },
+  {
+    "question": "Is there an API available?",
+    "answer": "Yes, we offer a RESTful API. Documentation is available on our developer portal."
+  },
+  {
+    "question": "Do you offer enterprise solutions?",
+    "answer": "Yes, contact sales@example.com for customized enterprise packages."
+  },
+  {
+    "question": "What languages are supported?",
+    "answer": "Currently, we support English, Spanish, French, and German."
+  },
+  {
+    "question": "How can I provide feedback?",
+    "answer": "We welcome feedback at feedback@example.com or via our in-app feedback form."
+  },
+  {
+    "question": "Can I schedule a demo?",
+    "answer": "Absolutely! Request a demo via our Contact Sales page."
+  }
+ ]
+ 

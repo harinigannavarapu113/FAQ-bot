@@ -1,0 +1,162 @@
+[
+  {
+    "question": "How can I reset my password? To reset your password, click on 'Forgot Password' on the login page.",
+    "answer": "To reset your password, click on 'Forgot Password' on the login page."
+  },
+  {
+    "question": "What is the refund policy? Our refund policy allows returns within 30 days of purchase.",
+    "answer": "Our refund policy allows returns within 30 days of purchase."
+  },
+  {
+    "question": "How do I contact support? You can contact support at support@example.com.",
+    "answer": "You can contact support at support@example.com."
+  },
+  {
+    "question": "Should I login now? Yes, you need to login to proceed further.",
+    "answer": "Yes, you need to login to proceed further."
+  },
+  {
+    "question": "How do I update my profile? To update your profile, go to Settings > Profile and make your changes.",
+    "answer": "To update your profile, go to Settings > Profile and make your changes."
+  },
+  {
+    "question": "Can I change my email address? Yes, navigate to your account settings and update your email address.",
+    "answer": "Yes, navigate to your account settings and update your email address."
+  },
+  {
+    "question": "Where can I view my order history? You can view your order history under the 'My Orders' section in your account.",
+    "answer": "You can view your order history under the 'My Orders' section in your account."
+  },
+  {
+    "question": "Do you offer customer support on weekends? Yes, our support team is available 7 days a week from 9 AM to 6 PM.",
+    "answer": "Yes, our support team is available 7 days a week from 9 AM to 6 PM."
+  },
+  {
+    "question": "Is my data secure? Yes, we use advanced encryption and follow best practices to keep your data secure.",
+    "answer": "Yes, we use advanced encryption and follow best practices to keep your data secure."
+  },
+  {
+    "question": "How can I delete my account? Please contact support@example.com to initiate account deletion.",
+    "answer": "Please contact support@example.com to initiate account deletion."
+  },
+  {
+    "question": "Can I track my shipment? Yes, tracking details will be sent to your registered email after dispatch.",
+    "answer": "Yes, tracking details will be sent to your registered email after dispatch."
+  },
+  {
+    "question": "What payment methods are accepted? We accept credit/debit cards, net banking, UPI, and digital wallets.",
+    "answer": "We accept credit/debit cards, net banking, UPI, and digital wallets."
+  },
+  {
+    "question": "Is there a mobile app? Yes, our mobile app is available on both Android and iOS platforms.",
+    "answer": "Yes, our mobile app is available on both Android and iOS platforms."
+  },
+  {
+    "question": "How can I subscribe to your newsletter? You can subscribe by entering your email at the bottom of our homepage.",
+    "answer": "You can subscribe by entering your email at the bottom of our homepage."
+  },
+  {
+    "question": "Can I cancel my order? Orders can be canceled within 2 hours of placement from the 'My Orders' section.",
+    "answer": "Orders can be canceled within 2 hours of placement from the 'My Orders' section."
+  },
+  {
+    "question": "How do I change my password? Go to Account Settings > Security > Change Password.",
+    "answer": "Go to Account Settings > Security > Change Password."
+  },
+  {
+    "question": "Why am I not receiving verification emails? Check your spam folder. If it's still missing, add no-reply@example.com to your contacts.",
+    "answer": "Check your spam folder. If it's still missing, add no-reply@example.com to your contacts."
+  },
+  {
+    "question": "Can I access my account on multiple devices? Yes, you can log in from multiple devices at the same time.",
+    "answer": "Yes, you can log in from multiple devices at the same time."
+  },
+  {
+    "question": "Is there a dark mode available? Yes, go to Settings > Display > Enable Dark Mode.",
+    "answer": "Yes, go to Settings > Display > Enable Dark Mode."
+  },
+  {
+    "question": "How do I report a bug or issue? You can report bugs via our support form or email us at bugs@example.com.",
+    "answer": "You can report bugs via our support form or email us at bugs@example.com."
+  },
+  {
+    "question": "What is the expected delivery time? Delivery usually takes 3\u20135 business days, depending on your location.",
+    "answer": "Delivery usually takes 3\u20135 business days, depending on your location."
+  },
+  {
+    "question": "How do I upgrade my plan? Go to Billing > Upgrade Plan and choose your preferred option.",
+    "answer": "Go to Billing > Upgrade Plan and choose your preferred option."
+  },
+  {
+    "question": "Will I lose data when switching plans? No, your data remains intact during plan upgrades or downgrades.",
+    "answer": "No, your data remains intact during plan upgrades or downgrades."
+  },
+  {
+    "question": "How can I turn off notifications? Navigate to Settings > Notifications and toggle off the ones you don't want.",
+    "answer": "Navigate to Settings > Notifications and toggle off the ones you don't want."
+  },
+  {
+    "question": "Can I share my subscription with others? Sharing subscriptions depends on the plan. Family and Team plans allow it.",
+    "answer": "Sharing subscriptions depends on the plan. Family and Team plans allow it."
+  },
+  {
+    "question": "Where are you based? Our headquarters is located in Bangalore, India.",
+    "answer": "Our headquarters is located in Bangalore, India."
+  },
+  {
+    "question": "How do I download my invoices? Invoices are available under Billing > Payment History.",
+    "answer": "Invoices are available under Billing > Payment History."
+  },
+  {
+    "question": "What browsers are supported? We support Chrome, Firefox, Edge, and Safari (latest versions).",
+    "answer": "We support Chrome, Firefox, Edge, and Safari (latest versions)."
+  },
+  {
+    "question": "Can I retrieve deleted data? Yes, deleted data can be recovered from Trash within 30 days.",
+    "answer": "Yes, deleted data can be recovered from Trash within 30 days."
+  },
+  {
+    "question": "How do I apply a promo code? You can apply promo codes at checkout before completing your payment.",
+    "answer": "You can apply promo codes at checkout before completing your payment."
+  },
+  {
+    "question": "What happens if my payment fails? You'll receive a notification, and we\u2019ll retry automatically after 24 hours.",
+    "answer": "You'll receive a notification, and we\u2019ll retry automatically after 24 hours."
+  },
+  {
+    "question": "Is there an API available? Yes, we offer a RESTful API. Documentation is available on our developer portal.",
+    "answer": "Yes, we offer a RESTful API. Documentation is available on our developer portal."
+  },
+  {
+    "question": "Do you offer enterprise solutions? Yes, contact sales@example.com for customized enterprise packages.",
+    "answer": "Yes, contact sales@example.com for customized enterprise packages."
+  },
+  {
+    "question": "What languages are supported? Currently, we support English, Spanish, French, and German.",
+    "answer": "Currently, we support English, Spanish, French, and German."
+  },
+  {
+    "question": "How can I provide feedback? We welcome feedback at feedback@example.com or via our in-app feedback form.",
+    "answer": "We welcome feedback at feedback@example.com or via our in-app feedback form."
+  },
+  {
+    "question": "Can I schedule a demo? Absolutely! Request a demo via our Contact Sales page.",
+    "answer": "Absolutely! Request a demo via our Contact Sales page."
+  },
+  {
+    "question": "Do you offer a free trial? Yes, we offer a 14-day free trial with access to all premium features.",
+    "answer": "Yes, we offer a 14-day free trial with access to all premium features."
+  },
+  {
+    "question": "Where can I update my billing information? Navigate to Billing > Payment Methods to update your billing info.",
+    "answer": "Navigate to Billing > Payment Methods to update your billing info."
+  },
+  {
+    "question": "What's the procedure to get a duplicate ID card at SRM? To get a duplicate ID card at SRM, visit the admin office and fill out the duplicate ID request form.",
+    "answer": "To get a duplicate ID card at SRM, visit the admin office and fill out the duplicate ID request form."
+  },
+  {
+    "question": "What's the procedure to get a duplicate ID card at SRM? To get a duplicate ID card at SRM, visit the admin office and fill out the duplicate ID request form.",
+    "answer": "To get a duplicate ID card at SRM, visit the admin office and fill out the duplicate ID request form."
+  }
+]
